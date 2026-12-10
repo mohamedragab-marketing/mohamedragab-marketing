@@ -12,8 +12,8 @@ I write the Arabic ad copy and set the creative direction myself.
 
 - [Dental clinic campaign plan, Helwan](https://github.com/mohamedragab-marketing/dental-clinic-campaign-plan): fixing the page and the Google profile first, then a two-ad-set WhatsApp test.
 - [Compost and gypsum go-to-market plan](https://github.com/mohamedragab-marketing/compost-gypsum-gtm-plan): turning a soil analysis into the spine of the offer, with six buyer segments and a two-week start.
-- [Sigma, winter hoodies](https://github.com/mohamedragab-marketing/sigma-hoodies-ad-campaign): ad campaign work, January 2026.
-- [Couch, online shoe store](https://github.com/mohamedragab-marketing/couch-shoe-store-ad-campaign): ad campaign work, January 2026.
+- [Sigma, winter hoodies](https://github.com/mohamedragab-marketing/sigma-hoodies-ad-campaign): a new brand's winter campaign, built and run on Meta and TikTok, then read and iterated on while it was live.
+- [Couch, online shoe store](https://github.com/mohamedragab-marketing/couch-shoe-store-ad-campaign): reworking the content and resetting the audience for a store that sells on quality, not on price.
 
 ## Tools
 
